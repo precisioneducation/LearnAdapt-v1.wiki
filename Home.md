@@ -36,7 +36,7 @@ This project is built on the **ES-LLMs Framework**: a multi-agent orchestration 
 This project is licensed under  
 **Modified Apache 2.0**  
 Free to use for academic, research, and educational purposes only.  
-[Read the full license →](License.md)
+[Read the full license →](/License.md)
 
 ---
 
