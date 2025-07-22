@@ -34,9 +34,9 @@ This project is built on the **ES-LLMs Framework**: a multi-agent orchestration 
 ## 📄 License
 
 This project is licensed under  
-**Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)**  
+**Modified Apache 2.0**  
 Free to use for academic, research, and educational purposes only.  
-[Read the full license →](https://creativecommons.org/licenses/by-nc/4.0/)
+[Read the full license →](License.md)
 
 ---
 
